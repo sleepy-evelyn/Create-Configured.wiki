@@ -22,7 +22,7 @@ If you are happy with this format you do not need to create a `name_generator` a
 ```json5
 {
   // A array of in-game locale codes: minecraft.wiki/w/Language. Used to target specific languages.
-  // If ignored train names will be included for all players regardless of set language.
+  // If excluded train names will be included for all players regardless of set language.
   "locales": ["en_gb", "lzh"]
   // 
   "names": [
@@ -35,28 +35,29 @@ If you are happy with this format you do not need to create a `name_generator` a
 For train names that don't match a simple format (above) you can define your own `name_generator`.
 
 ```json5
-"name_generator": {
-  // Sets a unique train operator name
-  // (optional, default = players name)
-  "operator": "LNER",
-  // A set of codes that can be used alongside the trains number 
-  // (optional, default = N/A)
-  "codes": ["TG", "N", "O"],
-  "number_format": {
-    // Range of numbers that can be randomly generated
-    "range": {
-      "min": 0, "max": 100
-    },
-    // Whether the number should be zero padded. For e.g. 004 instead of 4. 
-    // (optional, default = false)
-    "zero_pad": true
-  },
-  // Creates a template for the trains name. Examples of names that could be produced...
-  // • LNER TG-034 Pacific Western
-  // • LNER N-245 Pacific Eastern
-  "template": "{operator} {code}-{number} {name}"
-},
 {
+  "name_generator": {
+    // Sets a unique train operator name
+    // (optional, default = players name)
+    "operator": "LNER",
+    // A set of codes that can be used alongside the trains number 
+    // (optional, default = N/A)
+    "codes": ["TG", "N", "O"],
+    "number_format": {
+      // Range of numbers that can be randomly generated
+      "range": {
+        "min": 0, "max": 100
+      },
+      // Whether the number should be zero padded. For e.g. 004 instead of 4. 
+      // (optional, default = false)
+      "zero_pad": true
+    },
+    // Creates a template for the trains name. Examples of names that could be produced...
+    // • LNER TG-034 Pacific Western
+    // • LNER N-245 Pacific Eastern
+    "template": "{operator} {code}-{number} {name}"
+  },
+  "locales": ["en_us"]
   "names": [
     // TODO
   ]

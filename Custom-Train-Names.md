@@ -1,6 +1,6 @@
 If `uniqueTrainNames` is enabled in `create-configured-server.toml`, any assembled train will automatically be given a unique name instead of `Unnamed Train Carriage [number]`.
 
-This helps create unique name for every single train, even if a trains name is not set in a station. If a train `operator` is not set it will also identify a trains assembler.
+This helps create a unique name for every single train, even if a name is not manually set in a station. If a train `operator` is not set it will also identify a trains assembler.
 
 ## Making Custom Names
 You can make your own custom train names and place them in `/assets/create_configured/train_names`.

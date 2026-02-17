@@ -2,7 +2,7 @@ If `uniqueTrainNames` is enabled in `create-configured-client.toml`, any assembl
 
 This helps identify a trains assembler on occasions when a trains name is not set in a station.
 
-## Making custom names
+## Making Custom Names
 You can make your own custom train names and place them in `/assets/create_configured/train_names`.
 The name of the JSON file doesn't matter but it's best to use an obvious identifier like `lner.json` or `shinkansen.json`.
 

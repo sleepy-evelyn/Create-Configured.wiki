@@ -15,7 +15,7 @@ By default train names take the following format:
 // {number} - Zero-padded number between 1 > 9999
 {operator} {number} {name}
 ```
-For e.g. a randomly generated name could be: `Sleepy_Evelyn 456 Steaming Billy`
+For e.g. a randomly generated name could be: `Sleepy_Evelyn 0456 Steaming Billy`
 
 If you are happy with this format you do not need to create a `name_generator` and can start providing custom train names.
 
